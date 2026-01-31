@@ -1,0 +1,500 @@
+{
+    "language": "en",
+    "words": [
+        {
+            "word": "Vacuum",
+            "hints": [
+                "Space",
+                "Empty",
+                "Pressure",
+                "Suction"
+            ]
+        },
+        {
+            "word": "Coffee",
+            "hints": [
+                "Morning",
+                "Beans",
+                "Caffeine",
+                "Espresso"
+            ]
+        },
+        {
+            "word": "Ocean",
+            "hints": [
+                "Waves",
+                "Salt",
+                "Blue",
+                "Deep"
+            ]
+        },
+        {
+            "word": "Mountain",
+            "hints": [
+                "Peak",
+                "Climb",
+                "Snow",
+                "Height"
+            ]
+        },
+        {
+            "word": "Guitar",
+            "hints": [
+                "Strings",
+                "Music",
+                "Acoustic",
+                "Fret"
+            ]
+        },
+        {
+            "word": "Library",
+            "hints": [
+                "Books",
+                "Quiet",
+                "Shelves",
+                "Reading"
+            ]
+        },
+        {
+            "word": "Pizza",
+            "hints": [
+                "Cheese",
+                "Italian",
+                "Slice",
+                "Dough"
+            ]
+        },
+        {
+            "word": "Elephant",
+            "hints": [
+                "Trunk",
+                "Gray",
+                "Large",
+                "Safari"
+            ]
+        },
+        {
+            "word": "Rainbow",
+            "hints": [
+                "Colors",
+                "Rain",
+                "Arc",
+                "Sky"
+            ]
+        },
+        {
+            "word": "Candle",
+            "hints": [
+                "Flame",
+                "Wax",
+                "Light",
+                "Wick"
+            ]
+        },
+        {
+            "word": "Umbrella",
+            "hints": [
+                "Rain",
+                "Cover",
+                "Handle",
+                "Wet"
+            ]
+        },
+        {
+            "word": "Keyboard",
+            "hints": [
+                "Type",
+                "Keys",
+                "Computer",
+                "Letters"
+            ]
+        },
+        {
+            "word": "Butterfly",
+            "hints": [
+                "Wings",
+                "Colorful",
+                "Caterpillar",
+                "Fly"
+            ]
+        },
+        {
+            "word": "Diamond",
+            "hints": [
+                "Gem",
+                "Sparkle",
+                "Ring",
+                "Carbon"
+            ]
+        },
+        {
+            "word": "Volcano",
+            "hints": [
+                "Lava",
+                "Eruption",
+                "Hot",
+                "Crater"
+            ]
+        },
+        {
+            "word": "Camera",
+            "hints": [
+                "Photo",
+                "Lens",
+                "Flash",
+                "Picture"
+            ]
+        },
+        {
+            "word": "Chocolate",
+            "hints": [
+                "Sweet",
+                "Cocoa",
+                "Brown",
+                "Candy"
+            ]
+        },
+        {
+            "word": "Helicopter",
+            "hints": [
+                "Fly",
+                "Blades",
+                "Hover",
+                "Air"
+            ]
+        },
+        {
+            "word": "Snowflake",
+            "hints": [
+                "Cold",
+                "Winter",
+                "Unique",
+                "Ice"
+            ]
+        },
+        {
+            "word": "Balloon",
+            "hints": [
+                "Float",
+                "Party",
+                "Air",
+                "Pop"
+            ]
+        },
+        {
+            "word": "Telescope",
+            "hints": [
+                "Stars",
+                "Zoom",
+                "Space",
+                "Observe"
+            ]
+        },
+        {
+            "word": "Waterfall",
+            "hints": [
+                "Flow",
+                "Rocks",
+                "Nature",
+                "Cascade"
+            ]
+        },
+        {
+            "word": "Lighthouse",
+            "hints": [
+                "Coast",
+                "Beacon",
+                "Ships",
+                "Tower"
+            ]
+        },
+        {
+            "word": "Penguin",
+            "hints": [
+                "Ice",
+                "Black and white",
+                "Waddle",
+                "Antarctic"
+            ]
+        },
+        {
+            "word": "Sunflower",
+            "hints": [
+                "Yellow",
+                "Seeds",
+                "Tall",
+                "Sun"
+            ]
+        },
+        {
+            "word": "Tornado",
+            "hints": [
+                "Wind",
+                "Spin",
+                "Storm",
+                "Destruction"
+            ]
+        },
+        {
+            "word": "Treasure",
+            "hints": [
+                "Gold",
+                "Hidden",
+                "Map",
+                "Chest"
+            ]
+        },
+        {
+            "word": "Unicorn",
+            "hints": [
+                "Horn",
+                "Magic",
+                "Horse",
+                "Fantasy"
+            ]
+        },
+        {
+            "word": "Wizard",
+            "hints": [
+                "Magic",
+                "Wand",
+                "Spell",
+                "Hat"
+            ]
+        },
+        {
+            "word": "Anchor",
+            "hints": [
+                "Ship",
+                "Heavy",
+                "Metal",
+                "Stay"
+            ]
+        },
+        {
+            "word": "Bridge",
+            "hints": [
+                "Cross",
+                "River",
+                "Connect",
+                "Structure"
+            ]
+        },
+        {
+            "word": "Castle",
+            "hints": [
+                "King",
+                "Medieval",
+                "Walls",
+                "Tower"
+            ]
+        },
+        {
+            "word": "Dragon",
+            "hints": [
+                "Fire",
+                "Wings",
+                "Scales",
+                "Legend"
+            ]
+        },
+        {
+            "word": "Fireworks",
+            "hints": [
+                "Explosion",
+                "Colors",
+                "Night",
+                "Celebration"
+            ]
+        },
+        {
+            "word": "Igloo",
+            "hints": [
+                "Ice",
+                "Eskimo",
+                "Cold",
+                "Dome"
+            ]
+        },
+        {
+            "word": "Jungle",
+            "hints": [
+                "Trees",
+                "Animals",
+                "Dense",
+                "Tropical"
+            ]
+        },
+        {
+            "word": "Kangaroo",
+            "hints": [
+                "Jump",
+                "Pouch",
+                "Australia",
+                "Marsupial"
+            ]
+        },
+        {
+            "word": "Magnet",
+            "hints": [
+                "Attract",
+                "Metal",
+                "Pole",
+                "Force"
+            ]
+        },
+        {
+            "word": "Necklace",
+            "hints": [
+                "Jewelry",
+                "Neck",
+                "Chain",
+                "Pendant"
+            ]
+        },
+        {
+            "word": "Oasis",
+            "hints": [
+                "Desert",
+                "Water",
+                "Palm",
+                "Refuge"
+            ]
+        },
+        {
+            "word": "Parachute",
+            "hints": [
+                "Fall",
+                "Sky",
+                "Slow",
+                "Jump"
+            ]
+        },
+        {
+            "word": "Quicksand",
+            "hints": [
+                "Sink",
+                "Sand",
+                "Danger",
+                "Trap"
+            ]
+        },
+        {
+            "word": "Robot",
+            "hints": [
+                "Machine",
+                "Metal",
+                "Program",
+                "Automatic"
+            ]
+        },
+        {
+            "word": "Satellite",
+            "hints": [
+                "Space",
+                "Orbit",
+                "Communication",
+                "Signal"
+            ]
+        },
+        {
+            "word": "Thunder",
+            "hints": [
+                "Storm",
+                "Loud",
+                "Lightning",
+                "Sound"
+            ]
+        },
+        {
+            "word": "Vampire",
+            "hints": [
+                "Blood",
+                "Night",
+                "Fangs",
+                "Immortal"
+            ]
+        },
+        {
+            "word": "Werewolf",
+            "hints": [
+                "Moon",
+                "Transform",
+                "Wolf",
+                "Night"
+            ]
+        },
+        {
+            "word": "X-ray",
+            "hints": [
+                "Bones",
+                "Medical",
+                "See-through",
+                "Radiation"
+            ]
+        },
+        {
+            "word": "Yeti",
+            "hints": [
+                "Snow",
+                "Monster",
+                "Himalaya",
+                "Bigfoot"
+            ]
+        },
+        {
+            "word": "Zombie",
+            "hints": [
+                "Undead",
+                "Brain",
+                "Walk",
+                "Horror"
+            ]
+        },
+        {
+            "word": "Astronaut",
+            "hints": [
+                "Space",
+                "Suit",
+                "Moon",
+                "NASA"
+            ]
+        },
+        {
+            "word": "Bakery",
+            "hints": [
+                "Bread",
+                "Oven",
+                "Pastry",
+                "Fresh"
+            ]
+        },
+        {
+            "word": "Compass",
+            "hints": [
+                "Direction",
+                "North",
+                "Navigate",
+                "Needle"
+            ]
+        },
+        {
+            "word": "Dolphin",
+            "hints": [
+                "Ocean",
+                "Smart",
+                "Jump",
+                "Mammal"
+            ]
+        },
+        {
+            "word": "Eclipse",
+            "hints": [
+                "Sun",
+                "Moon",
+                "Shadow",
+                "Rare"
+            ]
+        }
+    ]
+}

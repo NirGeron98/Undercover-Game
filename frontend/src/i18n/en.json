@@ -1,0 +1,49 @@
+{
+    "common": {
+        "appName": "Undercover",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success"
+    },
+    "login": {
+        "title": "Welcome",
+        "subtitle": "Sign in with Google to play"
+    },
+    "setup": {
+        "title": "Game Setup",
+        "subtitle": "Configure your game settings",
+        "playersCount": "Number of Players",
+        "impostersCount": "Number of Imposters",
+        "language": "Game Language",
+        "languageHe": "Hebrew",
+        "languageEn": "English",
+        "start": "Start Game",
+        "minPlayers": "Minimum",
+        "maxPlayers": "Maximum",
+        "maxImposters": "Max Imposters"
+    },
+    "reveal": {
+        "title": "Card Reveal",
+        "playerLabel": "Player",
+        "tapToReveal": "Tap to reveal your card",
+        "reveal": "Reveal",
+        "hide": "Hide",
+        "nextPlayer": "Next Player",
+        "startRound": "Start the Round",
+        "passPhone": "Pass the phone to the next player"
+    },
+    "roles": {
+        "citizen": "Citizen",
+        "imposter": "Imposter"
+    },
+    "start": {
+        "title": "Start Round",
+        "subtitle": "The game is about to begin",
+        "startingPlayer": "Starting Player",
+        "newGame": "New Game",
+        "instructions": "This player starts the discussion"
+    },
+    "header": {
+        "logout": "Logout"
+    }
+}

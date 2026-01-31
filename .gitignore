@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+backend/__pycache__/
+backend/**/__pycache__/
+
+# Environment files
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Virtual environments
+backend/venv/
+backend/.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Testing
+.coverage
+htmlcov/
+coverage/

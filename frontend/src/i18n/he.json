@@ -1,0 +1,49 @@
+{
+    "common": {
+        "appName": "מתחזה",
+        "loading": "טוען...",
+        "error": "שגיאה",
+        "success": "הצלחה"
+    },
+    "login": {
+        "title": "ברוכים הבאים",
+        "subtitle": "התחברו עם Google כדי לשחק"
+    },
+    "setup": {
+        "title": "הגדרת משחק",
+        "subtitle": "הגדירו את פרטי המשחק",
+        "playersCount": "מספר שחקנים",
+        "impostersCount": "מספר מתחזים",
+        "language": "שפת המשחק",
+        "languageHe": "עברית",
+        "languageEn": "אנגלית",
+        "start": "התחל משחק",
+        "minPlayers": "מינימום",
+        "maxPlayers": "מקסימום",
+        "maxImposters": "מקסימום מתחזים"
+    },
+    "reveal": {
+        "title": "חשיפת כרטיס",
+        "playerLabel": "שחקן",
+        "tapToReveal": "לחצו לחשיפת הכרטיס",
+        "reveal": "חשוף",
+        "hide": "הסתר",
+        "nextPlayer": "שחקן הבא",
+        "startRound": "התחל סיבוב",
+        "passPhone": "העבירו את הטלפון לשחקן הבא"
+    },
+    "roles": {
+        "citizen": "אזרח",
+        "imposter": "מתחזה"
+    },
+    "start": {
+        "title": "התחלת סיבוב",
+        "subtitle": "המשחק עומד להתחיל",
+        "startingPlayer": "שחקן פותח",
+        "newGame": "משחק חדש",
+        "instructions": "שחקן זה מתחיל את הדיון"
+    },
+    "header": {
+        "logout": "התנתקות"
+    }
+}
